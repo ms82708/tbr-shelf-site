@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Source Licenses — TBR Shelf</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+      background: #f9fafb;
+      color: #1a1a2e;
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+      padding: 32px 24px;
+    }
+
+    @media (min-width: 600px) {
+      body { padding: 40px 24px; }
+      .container { padding: 48px 40px; }
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .app-name {
+      font-size: 1.1rem;
+      color: #6b7280;
+      margin-bottom: 4px;
+    }
+
+    .effective-date {
+      font-size: 0.875rem;
+      color: #9ca3af;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    p {
+      margin-bottom: 16px;
+      color: #374151;
+    }
+
+    .intro {
+      margin-bottom: 8px;
+    }
+
+    .library-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .library-item {
+      padding: 16px;
+      margin-bottom: 12px;
+      background: #f9fafb;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .library-item h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .library-item .description {
+      font-size: 0.9rem;
+      color: #4b5563;
+      margin-bottom: 6px;
+    }
+
+    .library-item .meta {
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+
+    .library-item .meta a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .library-item .meta a:hover {
+      text-decoration: underline;
+    }
+
+    .license-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: #e0e7ff;
+      color: #4338ca;
+    }
+
+    .contact-placeholder {
+      color: #9ca3af;
+      font-style: italic;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #e5e7eb;
+      margin: 24px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Open Source Licenses</h1>
+    <p class="app-name">TBR Shelf</p>
+    <p class="effective-date">Effective date: June 4, 2026</p>
+
+    <p class="intro">
+      TBR Shelf uses open-source software. We are grateful to the developers
+      and communities who make these projects available.
+    </p>
+
+    <h2>Third-Party Libraries</h2>
+    <p>The following third-party libraries are used in TBR Shelf:</p>
+
+    <ul class="library-list">
+
+      <li class="library-item">
+        <h3>React</h3>
+        <p class="description">A JavaScript library for building user interfaces. Core UI framework.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/facebook/react" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>React Native</h3>
+        <p class="description">A framework for building native applications using React. Core mobile framework.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/facebook/react-native" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>react-native-webview</h3>
+        <p class="description">A cross-platform WebView component for React Native. Used to render EPUB books inside the reader.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/react-native-webview/react-native-webview" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>epubjs</h3>
+        <p class="description">A JavaScript library for rendering EPUB documents in the browser. Powers the in-app EPUB reader.</p>
+        <p class="meta">
+          <span class="license-badge">BSD-2-Clause</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/futurepress/epub.js" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>react-native-quick-sqlite</h3>
+        <p class="description">Fast SQLite bindings for React Native. Used for storing books, bookmarks, highlights, and notes.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/margelo/react-native-quick-sqlite" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>react-native-mmkv</h3>
+        <p class="description">Fast key-value storage for React Native powered by MMKV (Tencent). Used for app settings and preferences.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/mrousavy/react-native-mmkv" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>react-native-fs</h3>
+        <p class="description">Native filesystem access for React Native. Used for reading and managing EPUB files.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/itinance/react-native-fs" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>@react-native-documents/picker</h3>
+        <p class="description">A document/file picker for React Native. Used to import EPUB books into the library.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/react-native-documents/picker" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>react-native-share</h3>
+        <p class="description">A share API for React Native. Used for sharing text and book files.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/react-native-share/react-native-share" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>@react-native-clipboard/clipboard</h3>
+        <p class="description">Clipboard API for React Native. Used for copying selected text in the reader.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/react-native-clipboard/clipboard" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>i18next</h3>
+        <p class="description">An internationalization-framework written in JavaScript. Powers the multi-language support.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/i18next/i18next" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>react-native-localize</h3>
+        <p class="description">Localization and locale detection for React Native. Used to detect the device language.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/zoontek/react-native-localize" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>react-native-safe-area-context</h3>
+        <p class="description">A flexible way to handle safe area insets in React Native.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/th3rdwave/react-native-safe-area-context" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>react-native-svg</h3>
+        <p class="description">SVG library for React Native. Used for rendering icons throughout the application.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/software-mansion/react-native-svg" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>js-sha1</h3>
+        <p class="description">A SHA-1 hash function for JavaScript. Used for content hash deduplication of imported EPUB files.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/emn178/js-sha1" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+      <li class="library-item">
+        <h3>react-native-nitro-modules</h3>
+        <p class="description">A core library for highly efficient JS-to-C++ bindings in React Native. Used as an infrastructure dependency.</p>
+        <p class="meta">
+          <span class="license-badge">MIT</span>
+          &nbsp;&middot;&nbsp;
+          <a href="https://github.com/mrousavy/nitro" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </li>
+
+    </ul>
+
+    <h2>License Notice</h2>
+    <p>
+      TBR Shelf uses third-party open-source libraries. Each library remains
+      under its own license. All licenses are hereby acknowledged and
+      attributed. Copies of the licenses are available in the respective
+      library repositories.
+    </p>
+
+    <h2>Disclaimer</h2>
+    <p>
+      This page is provided for attribution and informational purposes. It
+      lists the open-source libraries used by TBR Shelf and their respective
+      licenses. The information on this page is provided "as is" without
+      warranty of any kind.
+    </p>
+
+    <h2>Contact</h2>
+    <p class="contact-placeholder">Developer contact: ms82708@gmail.com</p>
+
+    <hr>
+    <p style="font-size:0.8rem;color:#9ca3af;">
+      TBR Shelf &mdash; Copyright &copy; 2026
+    </p>
+  </div>
+</body>
+</html>
